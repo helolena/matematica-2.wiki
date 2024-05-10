@@ -1,73 +1,58 @@
-``Welcome to the matematica-2 wiki!
-section>
-</body>
-<!DOCTYPE html>
-<html>
 
-<head>
-   <!DOCTYPE html>
-<html lang="en">
+ 
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mentorias para Desenvolvimento Pessoal</title>
-    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <div class="container">
-            <h1>Mentorias para Desenvolvimento Pessoal</h1>
-            <nav>
-                <ul>
-                    <li><a href="#about">Sobre</a> vivendo para ajudar vocês ser melhor.</li>
-                    <li><a href="#mentors">Mentores</a></li> mentores confiáveis com experiência a mais de um ano 
-                    <li><a href="#subscribe">Assine Agora</a></li> para viver a vida dos sonhos.
-                    <li><a href="#contact">Contato</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-    
-    </h2> Helena Ferreira Gonçalves 
-   Antônio Carlos dos Santos 
-            <div class="mentor">https://pin.it/3rS3In97r
-                <img src="mentor1.jpg" alt="Mentor 1">
-                <h3> Helena Ferreira Gonçalves </h3>
-                <p>mentora sobre desenvolvimento na área pessoal, três anos de experiência .</p>
-            </div>
-            <div class="mentor">https://pin.it/6PJqvA02v
-                <img src="mentor2.jpg" alt="Mentor 2">
-                <h3>Antônio Carlos dos Santos </h3>
-                <p>mentor sobre desenvolvimento na área de finanças, 6 anos de experiência .</p>
-            </div>
 
-    <"subscribe">
-        <div class="container">
-            <h2>Assine Agora</h2>
-            <p>Nossa assinatura é sua porta de entrada para uma jornada de autodescoberta e crescimento contínuo. Não espere mais, assine agora e comece sua transformação pessoal!.</p>
-            <a href="#" class="btn">Assinar Agora</a>
+    <header>
+        <h1>Bem-vindo ao nosso site de mentorias!</h1>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#mentores">Nossos Mentores</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="sobre">
+        <h2>Sobre</h2>
+        <p>Oferecemos mentorias personalizadas para o desenvolvimento pessoal e financeiro. Entre em contato para saber mais sobre nossos programas!</p>
+    </section>
+
+    <section id="mentores">
+        <h2>Nossos Mentores</h2>
+        <div class="mentor">
+            <h3>Helena Ferreira Gonçalves</h3>
+            <p>Com mais de 3 anos de experiência na área de desenvolvimento pessoal, Helena é apaixonada por ajudar as pessoas a alcançarem seu potencial máximo.</p>
+            <p>Frase inspiradora: "Acredite no poder da transformação pessoal e nunca subestime seu próprio crescimento."</p>
+        </div>
+        <div class="mentor">
+            <h3>Antônio Carlos dos Santos</h3>
+            <p>Com 5 anos de atuação na área de desenvolvimento pessoal financeiro, Antônio é especializado em ajudar indivíduos a conquistarem independência financeira e prosperidade.</p>
+            <p>Frase inspiradora: "O caminho para a liberdade financeira começa com educação e disciplina."</p>
         </div>
     </section>
 
-    <section id="contact">
-        <div class="container">
-            <h2>Contato</h2>
-            <p>Entre em contato conosco para mais informações.</p>
-            <form action="#" method="POST">
-                <input type="text" name="name" placeholder="Nome" required>
-                <input type="email" name="email" placeholder="Email" required>
-                <textarea name="message" placeholder="Mensagem" required></textarea>
-                <button type="submit">Enviar</button>
-            </form>
-        </div>
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Entre em contato conosco para agendar uma mentoria personalizada ou esclarecer suas dúvidas:</p>
+        <p>Email: contato@mentorias.com</p>
     </section>
 
     <footer>
-        <div class="container">
-            <p>&copy; 2024 Mentorias para Desenvolvimento Pessoal. Todos os direitos reservados.</p>
-        </div>
+        <p>&copy; 2021 Mentorias para Desenvolvimento Pessoal. Todos os direitos reservados.</p>
     </footer>
+
 </body>
 </html>
-   
-</html>
+ 
+
+
+    
