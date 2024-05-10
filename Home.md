@@ -1,4 +1,4 @@
-Welcome to the matematica-2 wiki!
+``Welcome to the matematica-2 wiki!
 section>
 </body>
 <!DOCTYPE html>
@@ -28,17 +28,7 @@ section>
         </div>
     </header>
     
-    <section id="about">
-        <div class="container">
-            <h2>Sobre</h2>
-            <p> vivendo para ajudar vocês ser mrlhor.</p>
-        </div>
-    </section>
-
-    <section id="mentors">
-        <div class="container">
-            <h2>Nossos Mentores</h2>
-            <h2> Lista de mentores </h2> Helena Ferreira Gonçalves 
+    </h2> Helena Ferreira Gonçalves 
    Antônio Carlos dos Santos 
             <div class="mentor">https://pin.it/3rS3In97r
                 <img src="mentor1.jpg" alt="Mentor 1">
@@ -51,7 +41,7 @@ section>
                 <p>mentor sobre desenvolvimento na área de finanças, 6 anos de experiência .</p>
             </div>
 
-    <section id="subscribe">
+    <"subscribe">
         <div class="container">
             <h2>Assine Agora</h2>
             <p>Nossa assinatura é sua porta de entrada para uma jornada de autodescoberta e crescimento contínuo. Não espere mais, assine agora e comece sua transformação pessoal!.</p>
